@@ -1,0 +1,4 @@
+*.pyc
+instance/
+portfolio.db
+.env

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ insight.title }} - Insights</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body data-theme="light">
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="/" class="logo">Portfolio</a>
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container section">
+        <a href="/" class="btn-text" style="margin-bottom: 2rem; display: inline-block;"><i
+                class="fas fa-arrow-left"></i> Back to Home</a>
+
+        <article class="insight-detail-content">
+            <span class="date">{{ insight.date }}</span>
+            <h1 class="hero-title" style="text-align: left; margin: 1rem 0;">{{ insight.title }}</h1>
+            <div class="detail-body">
+                <p class="large-text">{{ insight.excerpt }}</p>
+                <div class="long-content">
+                    {{ insight.content | safe if insight.content else "Full article content coming soon..." }}
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+
+</html>

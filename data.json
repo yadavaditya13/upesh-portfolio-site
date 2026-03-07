@@ -1,0 +1,348 @@
+{
+  "hero": {
+    "title": "Manufacturing and Quality Systems Engineer",
+    "subtitle": "EV & Battery Production | Lean Operations | Industrial Utility Systems",
+    "description": "Manufacturing and Quality Systems Engineer with 6+ years of international experience across EV system development, battery production ramp-up, industrial utilities, and Lean manufacturing.",
+    "cta_text": "Download Resume",
+    "cta_link": "/static/uploads/Upesh_Yadav__02_CV.pdf",
+    "visible": true,
+    "order": 0
+  },
+  "about": {
+    "title": "Professional Summary",
+    "description": "Manufacturing and Quality Systems Engineer with 6+ years of international experience across EV system development, battery production ramp-up, industrial utilities, and Lean manufacturing. Proven track record in scaling production systems, implementing ISO 9001\u2013aligned QMS toward IATF 16949, improving operational KPIs, and maintaining >99% production system availability at Tesla. Strong system-level thinker combining mechanical engineering, quality management, and operational excellence.",
+    "image": "/static/uploads/profilepic.jpg",
+    "visible": true,
+    "order": 1
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "email1": "upesh.deutsch@gmail.com",
+    "phone1": "+49 15510393643",
+    "address1": "Berlin 10179",
+    "city": "Berlin",
+    "zipcode": "10179",
+    "country": "Germany",
+    "email2": "",
+    "phone2": "",
+    "address2": "",
+    "linkedin": "https://www.linkedin.com/in/upesh-yadav-97731292/",
+    "visible": true,
+    "order": 9
+  },
+  "skills": {
+    "title": "CORE COMPETENCIES",
+    "visible": true,
+    "order": 2,
+    "items": [
+      {
+        "name": "Production readiness",
+        "level": "Expert",
+        "category": "Manufacturing & Operations"
+      },
+      {
+        "name": "Preventive maintenance",
+        "level": "Expert",
+        "category": "Manufacturing & Operations"
+      },
+      {
+        "name": "HVAC & compressed air systems",
+        "level": "Expert",
+        "category": "Manufacturing & Operations"
+      },
+      {
+        "name": "Utility systems commissioning",
+        "level": "Expert",
+        "category": "Manufacturing & Operations"
+      },
+      {
+        "name": "Production ramp-up support",
+        "level": "Expert",
+        "category": "Manufacturing & Operations"
+      },
+      {
+        "name": "Lean manufacturing implementation",
+        "level": "Expert",
+        "category": "Manufacturing & Operations"
+      },
+      {
+        "name": "Value Stream Mapping",
+        "level": "Expert",
+        "category": "Manufacturing & Operations"
+      },
+      {
+        "name": "ISO 9001",
+        "level": "Expert",
+        "category": "Quality & Compliance"
+      },
+      {
+        "name": "IATF 16949",
+        "level": "Expert",
+        "category": "Quality & Compliance"
+      },
+      {
+        "name": "CAPA & Root Cause Analysis",
+        "level": "Expert",
+        "category": "Quality & Compliance"
+      },
+      {
+        "name": "Supplier development & onboarding",
+        "level": "Expert",
+        "category": "Quality & Compliance"
+      },
+      {
+        "name": "KPI development & process matrix",
+        "level": "Expert",
+        "category": "Quality & Compliance"
+      },
+      {
+        "name": "Process standardization",
+        "level": "Expert",
+        "category": "Quality & Compliance"
+      },
+      {
+        "name": "SCAR, FAI, Supplier audits",
+        "level": "Expert",
+        "category": "Quality & Compliance"
+      },
+      {
+        "name": "Mechanical system design",
+        "level": "Expert",
+        "category": "Engineering & Systems Integration"
+      },
+      {
+        "name": "Load calculations & FEA (Femap)",
+        "level": "Expert",
+        "category": "Engineering & Systems Integration"
+      },
+      {
+        "name": "Thermal system modelling",
+        "level": "Expert",
+        "category": "Engineering & Systems Integration"
+      },
+      {
+        "name": "Energy storage system integration",
+        "level": "Expert",
+        "category": "Engineering & Systems Integration"
+      },
+      {
+        "name": "Cross-functional project coordination",
+        "level": "Expert",
+        "category": "Engineering & Systems Integration"
+      },
+      {
+        "name": "SolidWorks",
+        "level": "Expert",
+        "category": "Tools & Technology"
+      },
+      {
+        "name": "Femap",
+        "level": "Expert",
+        "category": "Tools & Technology"
+      },
+      {
+        "name": "ANSYS",
+        "level": "Expert",
+        "category": "Tools & Technology"
+      },
+      {
+        "name": "SAP S/4HANA (Basic)",
+        "level": "Basic",
+        "category": "Tools & Technology"
+      },
+      {
+        "name": "Power BI",
+        "level": "Advanced",
+        "category": "Tools & Technology"
+      },
+      {
+        "name": "Advanced MS Excel",
+        "level": "Expert",
+        "category": "Tools & Technology"
+      },
+      {
+        "name": "Low-code ERP systems",
+        "level": "Advanced",
+        "category": "Tools & Technology"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Project Highlights",
+    "visible": true,
+    "order": 5,
+    "items": [
+      {
+        "title": "\ud83d\udd0b EV Powertrain Retrofit Project",
+        "description": "Retrofit IC vehicle to EV. Designed and simulated a powertrain mounting system, performed structural load analysis, and planned fabrication.",
+        "content": "Context: Retrofit IC vehicle to EV\nRole: Mechanical System Engineer\nResponsibility:\n\u2022 Designed and simulated a powertrain mounting system\n\u2022 Performed structural load analysis (Femap)\n\u2022 Planned fabrication & installation\n\u2022 Developed a validation test plan\n\nImpact:\n\u2022 Successfully validated performance under operational load\n\u2022 Established a repeatable testing framework for future EV conversions",
+        "category": "EV Systems",
+        "link": "#",
+        "image": "/static/uploads/project_ev.jpg"
+      },
+      {
+        "title": "\ud83c\udf21 Heat Exchanger System \u2013 1.5T LCV",
+        "description": "Optimized cooling efficiency for the light commercial EV platform. Conducted heat load calculations and tech modeling.",
+        "content": "Role: Mechanical System Engineer\nWork:\n\u2022 Heat load calculations & simulation\n\u2022 Technical Excel modeling tool development\n\u2022 CAD & FEA validation\n\nImpact:\n\u2022 Optimized cooling efficiency for the light commercial EV platform\n\u2022 Reduced thermal risk during high load operation",
+        "category": "Thermal Systems",
+        "link": "#",
+        "image": "/static/uploads/project_heat.jpg"
+      },
+      {
+        "title": "\ud83d\udd0b 23kW High Voltage Electrical Energy Storage System",
+        "description": "Mechanical design + electro-mechanical integration for a high-voltage energy storage prototype.",
+        "content": "Role: Mechanical System Engineer\nScope:\n\u2022 Mechanical design + electro-mechanical integration\n\u2022 Sourcing, fabrication, installation\n\u2022 Cross-functional testing & validation\n\nImpact:\n\u2022 Delivered a fully integrated system prototype\n\u2022 Created a structured validation workflow",
+        "category": "Energy Storage",
+        "link": "#",
+        "image": "/static/uploads/project_ess.jpg"
+      },
+      {
+        "title": "\ud83c\udfed Battery Pack Pilot Production & QMS Transformation",
+        "description": "Standardized production & supply chain workflows, achieving ~15% operational efficiency improvement.",
+        "content": "Role: Lead Engineer \u2013 Quality Systems\nTeam: 10 members\nChallenge: Scale pilot production + align to IATF 16949\nActions:\n\u2022 Gap analysis ISO 9001 \u2192 IATF 16949\n\u2022 KPI framework for all departments\n\u2022 Supplier qualification & audit system\n\u2022 Developed a low-code ERP for live KPI tracking\n\u2022 Implemented SCAR & FAI systems\n\nImpact:\n\u2022 Standardized production & supply chain workflows\n\u2022 Reduced supplier non-conformance\n\u2022 Enabled scalable production ramp-up\n\u2022 ~15% operational efficiency improvement\n\u2022 ~10% reduction in quality errors\n\u2022 ~30% reduction in manual reporting time",
+        "category": "Manufacturing",
+        "link": "#",
+        "image": "/static/uploads/project_battery.jpg"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "visible": true,
+    "order": 7,
+    "items": [
+      {
+        "name": "Associate Manager Quality & Reliability - TS",
+        "company": "Tesla (Mechanical Quality Control)",
+        "feedback": "I am pleased to recommend Upesh, who worked with our team as a Mechanical Quality Control Intern. During his time with us, he consistently demonstrated strong technical understanding, professionalism, and a proactive attitude toward learning.\nHe managed excellent coordination with multiple stakeholders, including site teams, contractors, and vendors, which significantly improved the closure of several legacy issues. His clear communication, ownership of tasks, and diligent follow-up helped resolve long\u2011pending items more efficiently and with minimal friction.\nIn addition, Upesh took initiative in consistently improving our quality control procedures.\nI am confident that Upesh will be a valuable asset to any organization looking for a motivated, detail\u2011oriented, and collaborative engineer. I strongly recommend him for roles in mechanical quality control and would be a great asset to the team."
+      }
+    ]
+  },
+  "approach": {
+    "title": "My Approach",
+    "visible": true,
+    "order": 8,
+    "description": "I work at the intersection of engineering design, production systems, and quality management. My approach is based on:",
+    "points": [
+      "Structured problem solving",
+      "System-level thinking",
+      "Data-driven decisions",
+      "Clear cross-functional communication",
+      "Adaptability in evolving production environments"
+    ]
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "visible": true,
+    "order": 3,
+    "items": [
+      {
+        "role": "Associate Mechanical Engineer - Technical Services",
+        "company": "Tesla - Berlin, Germany",
+        "duration": "August 2025 - February 2026",
+        "description": "Managed operational reliability of mechanical utility system supporting high-volume production. Maintained >99% system availability across production areas. Executed preventive maintenance strategy, reducing HVAC-related unplanned downtime by ~15%. Supported commissioning and handover of mechanical systems with EPC contractors.",
+        "category": "Full-time"
+      },
+      {
+        "role": "Intern Quality Control Mechanical Engineering",
+        "company": "Tesla - Berlin, Germany",
+        "duration": "October 2024 - July 2025",
+        "description": "Performed quality inspections on mechanical systems affecting production readiness. Closed ~70% of open quality and operational issues through structured root-cause analysis. Coordinated with Manufacturing, Fire Protection, Technical Services, and Construction teams.",
+        "category": "Internship"
+      },
+      {
+        "role": "Lead Engineer Quality System",
+        "company": "Cellprop Pvt. Ltd. - Bengaluru, India",
+        "duration": "May 2022 - August 2023",
+        "description": "Led company-wide QMS implementation aligned with ISO 9001 and IATF 16949 requirements, improving audit readiness by ~20%. Defined and implemented a KPI framework across departments, improving operational efficiency by ~15%. Designed and deployed a low-code ERP system for quality tracking, reducing manual reporting time by ~30%.",
+        "category": "Lead"
+      },
+      {
+        "role": "Mechanical System Engineer",
+        "company": "Cellprop Pvt. Ltd. - Bengaluru, India",
+        "duration": "February 2020 - April 2022",
+        "description": "Led mechanical integration and system assembly for 23kW Energy Storage System. Executed full system validation and performance testing. Developed process planning, MRP, and inspection workflows for Battery Pack Pilot Production.",
+        "category": "Engineer"
+      },
+      {
+        "role": "Quality Control Engineer",
+        "company": "Fire-Stone Industries - Mumbai, India",
+        "duration": "November 2018 - October 2019",
+        "description": "Conducted quality planning and inspection of fire extinguishers as per BIS standards. Managed daily, monthly, and annual inspection cycles. Prepared compliance and performance reports.",
+        "category": "Full-time"
+      }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "visible": true,
+    "order": 4,
+    "items": [
+      {
+        "degree": "M.B.A. & Engineering - Operational Excellence",
+        "school": "Hochschule Hof - Hof, Germany",
+        "year": "2023 - 2025",
+        "grade": "CGPA: 1,5"
+      },
+      {
+        "degree": "Bachelor of Engineering - Mechanical Engineering",
+        "school": "University of Mumbai - Mumbai, India",
+        "year": "2015 - 2018",
+        "grade": "CGPA: 2,2"
+      }
+    ]
+  },
+  "languages": {
+    "title": "Languages",
+    "visible": true,
+    "order": 10,
+    "items": [
+      {
+        "name": "English",
+        "level": "Fluent"
+      },
+      {
+        "name": "German",
+        "level": "Intermediate (B1)"
+      }
+    ]
+  },
+  "certifications": {
+    "title": "Certifications",
+    "visible": true,
+    "order": 11,
+    "items": [
+      {
+        "name": "Power BI",
+        "description": "Microsoft Power BI Desktop for Business Intelligence (Udemy) - Aug 2024"
+      },
+      {
+        "name": "SAP",
+        "description": "Introduction into Business Management Systems with SAP (Hochschule Hof) - Apr 2024"
+      },
+      {
+        "name": "Internal Auditor",
+        "description": "Certified Integrated Management System Internal Auditor (TUV India) - Aug 2020"
+      }
+    ]
+  },
+  "blog": {
+    "title": "Professional Insights",
+    "visible": true,
+    "order": 6,
+    "items": [
+      {
+        "title": "The Future of EV Manufacturing",
+        "date": "2024-05-15",
+        "excerpt": "Exploring the shift towards sustainable production ramp-up in the automotive industry.",
+        "content": "<h2>Overview</h2><p>The transition to electric vehicles (EVs) isn't just about the cars themselves; it's about reinventing how we build them. In this article, we delve into the core challenges and opportunities in EV production ramp-up.</p><h3>Key Points</h3><ul><li>Battery production scale</li><li>Supply chain resilience</li><li>Lean manufacturing in the age of automation</li></ul>"
+      },
+      {
+        "title": "Implementing Lean in Quality Systems",
+        "date": "2024-04-20",
+        "excerpt": "How to align QMS with operational excellence for maximum efficiency.",
+        "content": "<h2>Introduction</h2><p>Lean manufacturing principles can significantly enhance Quality Management Systems (QMS). By focusing on value creation and waste elimination, organizations can achieve higher standards with fewer resources.</p>"
+      }
+    ]
+  }
+}

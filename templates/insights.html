@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Insights - Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="/" class="logo">Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><button id="theme-toggle" class="theme-toggle-btn"><i class="fas fa-moon"></i></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container section">
+        <a href="/" class="btn-text" style="margin-bottom: 2rem; display: inline-block;">
+            <i class="fas fa-arrow-left"></i> Back to Home
+        </a>
+
+        <h1 class="section-title" style="text-align: left;">{{ data.blog.title }}</h1>
+        <p class="section-subtitle" style="text-align: left; margin: 0 0 3rem 0;">A collection of my thoughts,
+            learnings, and professional insights.</p>
+
+        <div class="blog-grid">
+            {% for post in data.blog['items'] %}
+            <div class="blog-card">
+                <h3>{{ post.title }}</h3>
+                <span class="date">{{ post.date }}</span>
+                <p>{{ post.excerpt }}</p>
+                <a href="{{ url_for('insight_detail', insight_id=loop.index0) }}" class="read-more">Read More</a>
+            </div>
+            {% endfor %}
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+
+</html>
